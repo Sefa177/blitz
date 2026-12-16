@@ -1,0 +1,13 @@
+[package]
+name = "blitz-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "blitz"
+path = "src/main.rs"
+
+[dependencies]
+blitz-core = { path = "../core" }
