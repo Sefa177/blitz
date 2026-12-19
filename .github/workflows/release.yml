@@ -43,7 +43,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - uses: dtolnay/rust-toolchain@4be7066ada7a949b0081c6d3b8265b71c2cf312b # stable
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
         with:
           targets: ${{ matrix.target }}
       - name: test
