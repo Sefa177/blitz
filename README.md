@@ -11,7 +11,15 @@ Target platforms: Linux x86_64, Windows x86_64.
     cargo test
     cargo build --release
 
-The `blitz` binary is `target/release/blitz`.
+## Download
+
+Releases on GitHub include ready-to-run binaries. Rust is not required.
+
+- Windows: `blitz-windows-x86_64.zip` (`blitz.exe`)
+- Linux x86_64: `blitz-linux-x86_64.tar.gz` (Ubuntu 22.04 glibc or newer)
+- macOS Apple Silicon and Intel: `blitz-macos-universal.tar.gz`
+
+A tag `v*` matching the version in `Cargo.toml` builds and publishes them (`.github/workflows/release.yml`).
 
 ## Use
 
